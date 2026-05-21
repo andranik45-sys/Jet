@@ -1,0 +1,6 @@
+{
+  "name": "AeroStrike",
+  "description": "High graphics realistic fighter combat simulator HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
